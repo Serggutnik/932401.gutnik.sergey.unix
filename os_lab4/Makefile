@@ -1,8 +1,6 @@
 obj-m += tsulab.o
 
-#KDIR ?= /lib/modules/$(shell uname -r)/build
-KDIR ?= /lib/modules/6.12.58-gentoo-dist/build
-
+KDIR ?= /lib/modules/$(shell uname -r)/build
 PWD := $(shell pwd)
 
 all:
